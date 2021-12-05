@@ -1,5 +1,23 @@
+## How to install this client?
+If you have encountered or used "youtube tutorials" on how to install and use this client, please disregard them.
+Many of them are faulty or outdated and as stated below, we do not support older versions.
+Or you may be having the Java Virtual Machine (JVM) or JNI error if you tried running the jar file,
+Meteor is a **Fabric Mod**. You aren't supposed to run the jar file, you are supposed to put it in your mods folder.
+
+For complete instructions, refer to the [Installation](https://github.com/MeteorDevelopment/meteor-client/wiki/Installation) manuals.
+
+## What are the dev builds and should I use them?
+
+Dev builds (or otherwise known as beta builds, nightly builds, etc) are available both on the [website](https://meteorclient.com/) and in the discord server's `#dev-builds` channel.
+For most of the time, dev builds are kept stable to use and are generally better due to having most recent fixes and features.
+If unstable changes were do made in dev builds, they are usually made clear with warnings such as for example, "Dont use".
+
+## How do I use Meteor on older Minecraft versions
+Meteor is written for the latest stable release of Minecraft.  
+You can use [multiconnect](https://www.curseforge.com/minecraft/mc-mods/multiconnect) if you want to connect to servers running other versions of Minecraft.
+
 ## How do I open the GUI?
-The default key for opening the GUI is <kbd>Right Shift</kbd> which you can change this via the Minecraft controls menu.  
+The default key for opening the GUI is <kbd>Right Shift</kbd> which you can change this via the Minecraft controls menu.
 Inside the GUI, you can left click on a Module to toggle it and right click to configure its settings.
 
 ## How do I use the HUD?
@@ -12,9 +30,16 @@ Inside the GUI, you can left click on a Module to toggle it and right click to c
 
 A red highlight on the hud element indicates that they are **OFF**. Simply left click to toggle and right click to configure.
 
-## How do I use Meteor on older Minecraft versions
-Meteor is written for the latest stable release of Minecraft.  
-You can use [multiconnect](https://www.curseforge.com/minecraft/mc-mods/multiconnect) if you want to connect to servers running other versions of Minecraft.
+## How do I import and export configs?
+You can use Copy Paste shortcuts in the GUI to copy and paste configs.
+- Windows and Linux: `Ctrl + C` and `Ctrl + V`
+- MacOS: `Cmd + C` and `Cmd + V`
+
+You can also use this feature in individual modules and individual tabs (GUI, Config, HUD, etc).
+
+## Can I please get configs/settings?
+We do not provide preset configs.
+You may try asking in the Discord server's public channels but staff are not obliged to give any answers.
 
 ## How to use Meteor with Optifine?
 Optifine is not and never will be supported by Meteor. We recommend using these instead,
