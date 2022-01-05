@@ -1,19 +1,16 @@
-## How to install this client?
-If you have encountered or used "youtube tutorials" on how to install and use this client, please disregard them.
-Many of them are faulty or outdated and as stated below, we do not support older versions.
-Or you may be having the Java Virtual Machine (JVM) or JNI error if you tried running the jar file,
-Meteor is a **Fabric Mod**. You aren't supposed to run the jar file, you are supposed to put it in your mods folder.
+## How do I install Meteor?
+If you have encountered or used YouTube "tutorials" on how to install and use Meteor, please disregard them.
+Many of them are incorrect or outdated and, as stated below, we do not support older versions.
 
-For complete instructions, refer to the [Installation](https://github.com/MeteorDevelopment/meteor-client/wiki/Installation) manuals.
+For in-depth installation instructions, refer to the [installation guide](https://github.com/MeteorDevelopment/meteor-client/wiki/Installation).
 
 ## What are the dev builds and should I use them?
+Dev builds (or otherwise known as betas, nightlies, etc) are available both on the [website](https://meteorclient.com/) and in the [discord server](https://meteorclient.com/discord)'s `#dev-builds` channel.
+Dev builds are generally very stable and much preferable to use due them to having most recent fixes and features.
+If unstable changes were do made in dev builds, they are usually made clear with warnings, for example: "Dont use".
 
-Dev builds (or otherwise known as beta builds, nightly builds, etc) are available both on the [website](https://meteorclient.com/) and in the discord server's `#dev-builds` channel.
-For most of the time, dev builds are kept stable to use and are generally better due to having most recent fixes and features.
-If unstable changes were do made in dev builds, they are usually made clear with warnings such as for example, "Dont use".
-
-## How do I use Meteor on older Minecraft versions
-Meteor is written for the latest stable release of Minecraft.  
+## How do I use Meteor on older Minecraft versions?
+Meteor is always kept up to date with the latest stable release of Minecraft.  
 You can use [multiconnect](https://www.curseforge.com/minecraft/mc-mods/multiconnect) if you want to connect to servers running other versions of Minecraft.
 
 ## How do I open the GUI?
@@ -21,10 +18,9 @@ The default key for opening the GUI is <kbd>Right Shift</kbd> which you can chan
 Inside the GUI, you can left click on a Module to toggle it and right click to configure its settings.
 
 ## How do I use the HUD?
-
-**Turn on the HUD Module**
-- Activate the HUD Module in the render category.
-- Go to the HUD tab (the top of the screen)
+- Go to the HUD tab (the top of the screen).
+- Check the "Active" checkbox to enable it.
+- Tweak any settings you would like and use the "Edit" button to access the HUD editor.
 
 ![image](https://user-images.githubusercontent.com/72693226/129832108-683ea81a-028c-4d96-8419-4a5dfde5f527.png)
 
@@ -42,23 +38,21 @@ We do not provide preset configs.
 You may try asking in the Discord server's public channels but staff are not obliged to give any answers.
 
 ## How to use Meteor with Optifine?
-Optifine is not and never will be supported by Meteor. We recommend using these instead,
+Optifine is not and never will be supported by Meteor. We recommend using these instead:
 
 - [Sodium](https://modrinth.com/mod/sodium) | Performance improvements (better than Optifine)
 - [Lithium](https://modrinth.com/mod/lithium) | Server optimisations
-- [Phosphor](https://modrinth.com/mod/phosphor) | Lighting engine improvements
-- [Iris](https://irisshaders.net/) | Shader support and bundled Sodium
+- [Starlight](https://modrinth.com/mod/starlight) | Lighting engine improvements
 
-More alternatives and the reason why its not supported [here](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754).
+More alternatives and the detailed reason optifine is not supported [here](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754).
 
 ## How do I use Baritone with Meteor?
 Meteor comes with Baritone built in, you don't need to download a standalone baritone.
-Baritone's default command prefix is `#` or you can use the Meteor command `.b`.
-You can view all of Baritone's commands [here](https://github.com/cabaletta/baritone/blob/master/USAGE.md)
-and settings [here](https://baritone.leijurv.com/baritone/api/Settings.html).
+Baritone's default command prefix is `#`.
+You can view all of Baritone's commands [here](https://github.com/cabaletta/baritone/blob/master/USAGE.md) and settings [here](https://baritone.leijurv.com/baritone/api/Settings.html).
 
 ## How do I dupe with Meteor?
-Finding dupes isn't an easy task. Public dupes get patched very quickly so alot of dupes are kept private.
+Finding dupes isn't an easy task. Public dupes get patched very quickly so a lot of dupes are kept private.
 For this reason, Meteor has no built in duping modules/features.
 
 ## Why can't I talk in the Meteor Discord?
