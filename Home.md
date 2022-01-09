@@ -44,7 +44,7 @@ Optifine is not and never will be supported by Meteor. We recommend using these 
 - [Lithium](https://modrinth.com/mod/lithium) | Server optimisations
 - [Starlight](https://modrinth.com/mod/starlight) | Lighting engine improvements
 
-More alternatives and the detailed reason optifine is not supported [here](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754).
+More alternatives and the detailed reason optifine is not supported [here](https://lambdaurora.dev/optifine_alternatives/).
 
 ## How do I use Baritone with Meteor?
 Meteor comes with Baritone built in, you don't need to download a standalone baritone.
