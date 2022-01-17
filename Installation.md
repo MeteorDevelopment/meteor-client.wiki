@@ -1,6 +1,6 @@
 ## Downloading
 
-The latest release of Meteor can be downloaded from [here](https://meteorclient.com) (0.4.6 for Minecraft 1.17.1 and 0.4.7 Dev Build for Minecraft 1.18).  
+The latest release of Meteor can be downloaded from [here](https://meteorclient.com) (0.4.6 for Minecraft 1.17.1 and 0.4.7 Dev Build for Minecraft 1.18.1).  
 *Disclaimer: If your antivirus flags Meteor as dangerous, it is probably because it is an executable (jar) file. If you have any concerns feel free to check the source code located within this repository.*
 
 ## Installing
