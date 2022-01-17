@@ -6,7 +6,7 @@ The latest release of Meteor can be downloaded from [here](https://meteorclient.
 ## Installing
 
 ### Minecraft Launcher
-If you already have Fabric installed for 1.17.1, skip to step 4.
+If you already have Fabric Loader installed, skip to step 4.
 
 1. Download the [Fabric installer](https://fabricmc.net/use/) and run it.
 2. Make sure 1.17.1 is selected, the path to your `.minecraft` folder is correct, and `create profile` is checked.
@@ -18,7 +18,7 @@ If you already have Fabric installed for 1.17.1, skip to step 4.
 
 ### MultiMC
 If you already have MultiMC installed, skip to step 2.  
-If you already have a MultiMC instance for 1.17.1 Fabric, skip to step 4.  
+If you already have a MultiMC instance with Fabric Loader, skip to step 4.  
 
 1. Download [MultiMC](https://multimc.org/#Download) and install it.
 2. Open MultiMC and click `Add Instance`, make sure 1.17.1 is selected, give your instance a name and click `OK`.
