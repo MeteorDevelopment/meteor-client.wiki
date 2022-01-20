@@ -10,6 +10,15 @@ A list of standard variables can be found [here](https://github.com/MeteorDevelo
 - `mc_version`: Minecraft version.
 - `fps`: Current FPS.
 
+### Meteor
+- `modules`: Total number of modules.
+- `active_modules`: Number of active modules.
+- `is_module_active(name)`: Returns true when the specified module is active.
+
+### Baritone
+- `is_pathing`: Returns true when Baritone is currently pathing.
+- `distance_to_goal`: Estimated distance to the goal.
+
 ### Player
 - `player`: Username.
 - `player.health`: Player's health.
