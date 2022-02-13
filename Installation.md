@@ -13,7 +13,7 @@ If you already have Fabric Loader installed, skip to step 4.
 3. Click `Install` and then wait for the process to complete.
 4. Open your `.minecraft` folder and create a folder within it called `mods`.
 4. Download Meteor from [here](https://meteorclient.com/download) and drag the downloaded jar file into the mods folder.
-5. Open the Minecraft Launcher and select the Fabric 1.17.1 profile.
+5. Open the Minecraft Launcher and select the Fabric 1.18.1 profile.
 6. Thats it, just click `Launch` to start up Meteor.
 
 ### MultiMC
