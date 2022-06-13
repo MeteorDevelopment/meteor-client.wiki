@@ -63,7 +63,7 @@ Various variables and functions can return more complex objects which fields can
 
 ### Entity
 - ` `: Entity's name.
-- `health`: Entity's health or 0 if the entitiy doesn't have health.
+- `health`: Entity's health or 0 if the entity doesn't have health.
 - `pos`: Entity's position formatted as `X: 0 Y: 0 Z: 0`.
 - `pos.x`: Entity's X position.
 - `pos.y`: Entity's Y position.
