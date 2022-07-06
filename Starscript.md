@@ -1,5 +1,5 @@
 # Starscript
-[Starscript](https://github.com/MeteorDevelopment/starscript) is the formatting language currently used in Discord Presence and .say command.  
+[Starscript](https://github.com/MeteorDevelopment/starscript) is the formatting language currently used in HUD, Discord Presence and .say command.  
 Full syntax can be found [here](https://github.com/MeteorDevelopment/starscript/wiki).
 
 ## Variables
@@ -9,29 +9,54 @@ A list of standard variables can be found [here](https://github.com/MeteorDevelo
 - `version`: Meteor version.
 - `mc_version`: Minecraft version.
 - `fps`: Current FPS.
+- `ping`: Your ping.
+- `time`: Time of your computer.
 
 ### Meteor
-- `modules`: Total number of modules.
-- `active_modules`: Number of active modules.
-- `is_module_active(name)`: Returns true when the specified module is active.
+- `meteor.modules`: Total number of modules.
+- `meteor.active_modules`: Number of active modules.
+- `meteor.is_module_active(id)`: Returns true when the specified module is active.
+- `meteor.get_module_info(id)`: Returns the module info string.
 
 ### Baritone
-- `is_pathing`: Returns true when Baritone is currently pathing.
-- `distance_to_goal`: Estimated distance to the goal.
+- `baritone.is_pathing`: Returns true when Baritone is currently pathing.
+- `baritone.distance_to_goal`: Estimated distance to the goal.
+- `baritone.process`: Current process.
+- `baritone.process_name`: Current process name.
+
+### Camera
+- `camera.pos.x`: Camera's X position.
+- `camera.pos.y`: Camera's Y position.
+- `camera.pos.z`: Camera's Z position.
+- `camera.opposite_pos.x`: Camera's X position in the opposite dimension.
+- `camera.opposite_pos.y`: Camera's Y position in the opposite dimension.
+- `camera.opposite_pos.z`: Camera's Z position in the opposite dimension.
+- `camera.yaw`: Camera's yaw rotation.
+- `camera.pitch`: Camera's pitch rotation.
+- `camera.direction`: Direction the camera is facing.
 
 ### Player
 - `player`: Username.
 - `player.health`: Player's health.
 - `player.hunger`: Player's hunger.
 - `player.speed`: Speed in blocks per second.
+- `player.breaking_progress`: Block breaking progress.
+- `player.biome`: Biome you are in.
+- `player.dimension`: Dimension you are in.
+- `player.opposite_dimension`: Opposite dimension to the one you are in.
 - `player.pos`: Player's position formatted as `X: 0 Y: 0 Z: 0`.
 - `player.pos.x`: Player's X position.
 - `player.pos.y`: Player's Y position.
 - `player.pos.z`: Player's Z position.
+- `player.opposite_pos.x`: Player's X position in the opposite dimension.
+- `player.opposite_pos.y`: Player's Y position in the opposite dimension.
+- `player.opposite_pos.z`: Player's Z position in the opposite dimension.
 - `player.yaw`: Player's yaw rotation.
 - `player.pitch`: Player's pitch rotation.
+- `player.direction`: Direction the player is facing.
 - `player.hand`: Player’s main held item. See [Item](https://github.com/MeteorDevelopment/meteor-client/wiki/Starscript#item).
 - `player.offhand`: Player’s offhand held item. See [Item](https://github.com/MeteorDevelopment/meteor-client/wiki/Starscript#item).
+- `player.hand_or_offhand`: Player’s main held item. See [Item](https://github.com/MeteorDevelopment/meteor-client/wiki/Starscript#item).
 - `player.get_item(slot)`: Item in the specified slot. See [Item](https://github.com/MeteorDevelopment/meteor-client/wiki/Starscript#item).
 - `player.count_items(id)`: Number of items in the entire inventory.
 
@@ -43,8 +68,8 @@ A list of standard variables can be found [here](https://github.com/MeteorDevelo
 - `server`: Server name.
 - `server.tps`: Server's TPS.
 - `server.time`: Server's time formatted as `16:00`.
-- `server.difficulty`: Server's difficulty.
 - `server.player_count`: Server's player count.
+- `server.difficulty`: Server's difficulty.
 
 ## Objects
 Various variables and functions can return more complex objects which fields can be accessed using `.`. An empty ` ` means the object iself and not accessing any field.
@@ -53,6 +78,8 @@ Various variables and functions can return more complex objects which fields can
 - ` `: Item's name formatted as `Stone 32x` or just `Stone` if count is 1.
 - `name`: Item's name.
 - `count`: Number of items.
+- `durability`: Current durability.
+- `max_durability`: Maximum durability.
 
 ### Block
 - ` `: Block's name.
