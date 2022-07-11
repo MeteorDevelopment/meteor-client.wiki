@@ -63,7 +63,7 @@ A list of standard variables can be found [here](https://github.com/MeteorDevelo
 - `player.xp.progress`: Player's XP progress to the next level (0-1).
 - `player.xp.total`: Player's total XP points.
 - `player.has_potion_effect(id)`: Checks whether the player has the specified potion effect.
-- `player.get_potion_effect(id)`: Returns the effect or null if the player doesn't have it. [Potion Effect](https://github.com/MeteorDevelopment/meteor-client/wiki/Starscript#potion_effect).
+- `player.get_potion_effect(id)`: Returns the effect or null if the player doesn't have it. See [Potion Effect](https://github.com/MeteorDevelopment/meteor-client/wiki/Starscript#potion-effect).
 - `player.get_stat(id)`, `player.get_stat(id, type)`: Returns the specified statistic for the player (updated once per second). Supported types are: mined, crafted, used, broken, picked_up, dropped, killed, killed_by and custom (custom is the default).
 
 ### Crosshair target
