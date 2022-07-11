@@ -59,6 +59,12 @@ A list of standard variables can be found [here](https://github.com/MeteorDevelo
 - `player.hand_or_offhand`: Player’s main held item. See [Item](https://github.com/MeteorDevelopment/meteor-client/wiki/Starscript#item).
 - `player.get_item(slot)`: Item in the specified slot. See [Item](https://github.com/MeteorDevelopment/meteor-client/wiki/Starscript#item).
 - `player.count_items(id)`: Number of items in the entire inventory.
+- `player.xp.level`: Player's XP level.
+- `player.xp.progress`: Player's XP progress to the next level (0-1).
+- `player.xp.total`: Player's total XP points.
+- `player.has_potion_effect(id)`: Checks whether the player has the specified potion effect.
+- `player.get_potion_effect(id)`: Returns the effect or null if the player doesn't have it. [Potion Effect](https://github.com/MeteorDevelopment/meteor-client/wiki/Starscript#potion_effect).
+- `player.get_stat(id)`, `player.get_stat(id, type)`: Returns the specified statistic for the player (updated once per second). Supported types are: mined, crafted, used, broken, picked_up, dropped, killed, killed_by and custom (custom is the default).
 
 ### Crosshair target
 - `crosshair_target.type`: Either `miss`, `block` or `entity` string.
@@ -95,3 +101,7 @@ Various variables and functions can return more complex objects which fields can
 - `pos.x`: Entity's X position.
 - `pos.y`: Entity's Y position.
 - `pos.z`: Entity's Z position.
+
+### Potion Effect
+- `duration`: Effect's duration in ticks.
+- `level`: Effect's level.
