@@ -11,6 +11,7 @@ A list of standard variables can be found [here](https://github.com/MeteorDevelo
 - `fps`: Current FPS.
 - `ping`: Your ping.
 - `time`: Time of your computer.
+- `cps`: Shows your average clicks per second.
 
 ### Meteor
 - `meteor.modules`: Total number of modules.
